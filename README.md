@@ -169,7 +169,4 @@ The most important finding is not the R² — it is the **SHAP hierarchy**: USD/
 ---
 
 ## Author
-Anz — Portfolio project for Pricing Assistant Manager application.
-Built with Python · Scikit-Learn · XGBoost · SHAP · Matplotlib · Seaborn
-
 GitHub: [anzaf18/indigo-pricing-ml-dcf](https://github.com/anzaf18/indigo-pricing-ml-dcf)
