@@ -17,7 +17,6 @@
 indigo-pricing-ml-dcf/
 ├── IndiGo_ML_Pricing_DCF.ipynb   ← Main Google Colab notebook
 ├── indigo_extended_data.xlsx      ← Dataset: 48 quarters FY2015–FY2026
-├── INTERVIEW_GUIDE.md             ← Full interview prep
 └── README.md
 ```
 
